@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project SAC</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: '#0c3c78',
+                        blue: { wallet: '#3b6fd8' },
+                        gold: '#d4a017',
+                        light: '#f5f8fc',
+                        indigo: { soft: '#e0e7ff' }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans leading-relaxed">
+
+    <!-- HEADER -->
+    <header class="bg-[#0c3c78] px-4 py-3 flex justify-between items-center fixed top-0 w-full z-50">
+        <div class="flex items-center">
+            <img src="Logo Wallet.png" alt="Logo" class="w-10 h-10 rounded-full">
+            <h1 class="text-[#f5f8fc] font-bold text-sm px-2">Welcome to Wallet</h1>
+        </div>
+        <nav>
+            <ul class="list-none flex flex-wrap gap-5">
+                <li><a href="#" class="text-black no-underline font-bold rounded-full px-4 py-2 bg-[#f5f8fc] text-sm cursor-pointer hover:bg-[#0c3c78] hover:text-[#f5f8fc] hover:border hover:border-[#f5f8fc] transition-all">Home</a></li>
+                <li><a href="#" class="text-black no-underline font-bold rounded-full px-4 py-2 bg-[#f5f8fc] text-sm cursor-pointer hover:bg-[#0c3c78] hover:text-[#f5f8fc] hover:border hover:border-[#f5f8fc] transition-all">Features</a></li>
+                <li><a href="#" class="text-black no-underline font-bold rounded-full px-4 py-2 bg-[#f5f8fc] text-sm cursor-pointer hover:bg-[#0c3c78] hover:text-[#f5f8fc] hover:border hover:border-[#f5f8fc] transition-all">Why Wallet?</a></li>
+                <li><a href="#" class="text-black no-underline font-bold rounded-full px-4 py-2 bg-[#f5f8fc] text-sm cursor-pointer hover:bg-[#0c3c78] hover:text-[#f5f8fc] hover:border hover:border-[#f5f8fc] transition-all">Pricing</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="px-5 pt-20">
+
+        <!-- HERO -->
+        <section class="flex items-center justify-center px-15 py-8 min-h-screen gap-16 flex-wrap">
+            <div class="max-w-lg">
+                <h1 class="text-5xl font-bold text-[#3b6fd8] mb-5">Pay smarter. Live better.</h1>
+                <p class="text-xl text-[#333] mb-8">A powerful wallet built for speed, security, and everyday convenience.</p>
+                <div class="flex gap-4">
+                    <button class="bg-[#0c3c78] text-white px-6 py-3 border-none rounded-full cursor-pointer hover:bg-[#3b6fd8] transition-colors">Free trial</button>
+                    <button class="bg-white text-[#0c3c78] px-6 py-3 border border-[#ccc] rounded-full cursor-pointer hover:bg-[#d87a3b] hover:text-white transition-colors">Learn more</button>
+                </div>
+            </div>
+            <div>
+                <img
+                    src="https://images.pexels.com/photos/6406691/pexels-photo-6406691.jpeg"
+                    alt="Wallet-image"
+                    class="w-80 h-80 object-cover rounded-full border-[6px] border-[#e0e7ff]"
+                />
+            </div>
+        </section>
+
+        <!-- APP FEATURES -->
+        <section class="text-center py-16 px-8 bg-[#f5f8fc] flex flex-col items-center">
+            <div class="text-center mb-8">
+                <h2 class="text-4xl font-bold mb-4">Awesome app features</h2>
+                <p class="text-lg text-[#555] mb-8">Built for speed, security, and everyday convenience.</p>
+            </div>
+            <div class="flex justify-center gap-8 flex-wrap">
+                <!-- Feature 1 -->
+                <div class="bg-white rounded-3xl p-10 w-60 flex flex-col items-center justify-between">
+                    <div class="w-24 h-24 bg-[#e0e7ff] rounded-full mb-4 shadow-md flex items-center justify-center text-5xl">⚡</div>
+                    <h3 class="text-xl font-bold mb-4">Fast performance</h3>
+                    <p class="text-base text-[#555] leading-relaxed">Lightning-fast transactions with instant payment processing. Send and receive money in seconds.</p>
+                </div>
+                <!-- Feature 2 -->
+                <div class="bg-white rounded-3xl p-10 w-60 flex flex-col items-center justify-between">
+                    <div class="w-24 h-24 bg-[#e0e7ff] rounded-full mb-4 shadow-md flex items-center justify-center text-5xl">🔒</div>
+                    <h3 class="text-xl font-bold mb-4">Bank-level security</h3>
+                    <p class="text-base text-[#555] leading-relaxed">Protected with 256-bit encryption and biometric authentication for your peace of mind.</p>
+                </div>
+                <!-- Feature 3 -->
+                <div class="bg-white rounded-3xl p-10 w-60 flex flex-col items-center justify-between">
+                    <div class="w-24 h-24 bg-[#e0e7ff] rounded-full mb-4 shadow-md flex items-center justify-center text-5xl">📱</div>
+                    <h3 class="text-xl font-bold mb-4">Simple & intuitive</h3>
+                    <p class="text-base text-[#555] leading-relaxed">Pay bills, split expenses, and manage your money with just a few taps on your phone.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- WHY SECTION -->
+        <section class="py-16">
+            <h2 class="text-4xl font-bold mb-4 text-center">Why choose Wallet?</h2>
+            <p class="text-lg text-[#555] text-center">Seamless payments, bank-grade security, and smart insights all in one app.</p>
+            <p class="text-lg text-[#555] text-center">Built to help you manage money faster, safer, and with total confidence.</p>
+            <div class="p-8 grid gap-2" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));">
+                <!-- Reason Items -->
+                <div class="m-4 px-4 py-2 flex justify-center items-center gap-4 max-h-20 rounded-full shadow-md">
+                    <div class="text-3xl rounded-full p-8 w-16 h-16 bg-[#e0e7ff] shadow flex items-center justify-center">🔑</div>
+                    <p class="max-w-[13rem] text-base">Fast, secure payments with bank-grade encryption</p>
+                </div>
+                <div class="m-4 px-4 py-2 flex justify-center items-center gap-4 max-h-20 rounded-full shadow-md">
+                    <div class="text-3xl rounded-full p-8 w-16 h-16 bg-[#e0e7ff] shadow flex items-center justify-center">⚙️</div>
+                    <p class="max-w-[13rem] text-base">Easy setup and one-touch transfers</p>
+                </div>
+                <div class="m-4 px-4 py-2 flex justify-center items-center gap-4 max-h-20 rounded-full shadow-md">
+                    <div class="text-3xl rounded-full p-8 w-16 h-16 bg-[#e0e7ff] shadow flex items-center justify-center">💲</div>
+                    <p class="max-w-[13rem] text-base">Low fees compared to traditional banks</p>
+                </div>
+                <div class="m-4 px-4 py-2 flex justify-center items-center gap-4 max-h-20 rounded-full shadow-md">
+                    <div class="text-3xl rounded-full p-8 w-16 h-16 bg-[#e0e7ff] shadow flex items-center justify-center">📉</div>
+                    <p class="max-w-[13rem] text-base">Smart budgeting and spending insights</p>
+                </div>
+                <div class="m-4 px-4 py-2 flex justify-center items-center gap-4 max-h-20 rounded-full shadow-md">
+                    <div class="text-3xl rounded-full p-8 w-16 h-16 bg-[#e0e7ff] shadow flex items-center justify-center">⏰</div>
+                    <p class="max-w-[13rem] text-base">Instant notifications for every transaction</p>
+                </div>
+                <div class="m-4 px-4 py-2 flex justify-center items-center gap-4 max-h-20 rounded-full shadow-md">
+                    <div class="text-3xl rounded-full p-8 w-16 h-16 bg-[#e0e7ff] shadow flex items-center justify-center">🏆</div>
+                    <p class="max-w-[13rem] text-base">Built-in rewards, cashback, or loyalty perks</p>
+                </div>
+                <div class="m-4 px-4 py-2 flex justify-center items-center gap-4 max-h-20 rounded-full shadow-md">
+                    <div class="text-3xl rounded-full p-8 w-16 h-16 bg-[#e0e7ff] shadow flex items-center justify-center">💻</div>
+                    <p class="max-w-[13rem] text-base">Works across devices with seamless syncing</p>
+                </div>
+                <div class="m-4 px-4 py-2 flex justify-center items-center gap-4 max-h-20 rounded-full shadow-md">
+                    <div class="text-3xl rounded-full p-8 w-16 h-16 bg-[#e0e7ff] shadow flex items-center justify-center">☎️</div>
+                    <p class="max-w-[13rem] text-base">24/7 support for wallet issues and fraud protection</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- PRICING -->
+        <section class="text-center py-20 px-8 bg-[#f5f8fc]">
+            <h1 class="text-4xl font-bold mb-4">Get awesome features, without extra charges</h1>
+            <p class="text-lg text-[#555] mb-8">
+                Start managing your money with ease. Send payments, track spending, and stay organized — all in one simple app.
+            </p>
+            <div class="flex justify-center gap-8 flex-wrap">
+                <!-- Starter -->
+                <div class="bg-white rounded-3xl px-6 py-10 w-60 flex flex-col items-center justify-between">
+                    <div class="text-4xl font-bold mb-4">$5</div>
+                    <p class="text-base text-[#555] mb-8 leading-relaxed">Perfect for getting started. Send and receive payments, track basic spending, and manage your wallet with ease.</p>
+                    <div class="bg-[#0c3c78] text-white px-8 py-3 rounded-full font-bold cursor-pointer hover:-translate-y-1 transition-transform">Starter</div>
+                </div>
+                <!-- Pro -->
+                <div class="bg-white rounded-3xl px-6 py-10 w-60 flex flex-col items-center justify-between">
+                    <div class="text-4xl font-bold mb-4">$39</div>
+                    <p class="text-base text-[#555] mb-8 leading-relaxed">Unlock advanced features with faster transfers, detailed insights, and smart tools to help you stay in control.</p>
+                    <div class="bg-[#0c3c78] text-white px-8 py-3 rounded-full font-bold cursor-pointer hover:-translate-y-1 transition-transform">Pro</div>
+                </div>
+                <!-- Gold -->
+                <div class="bg-white rounded-3xl px-6 py-10 w-60 flex flex-col items-center justify-between">
+                    <div class="text-4xl font-bold mb-4 text-[#d4a017]">$99</div>
+                    <p class="text-base text-[#555] mb-8 leading-relaxed">Everything in Pro, plus premium support, enhanced security, and powerful features for high-volume transactions.</p>
+                    <div class="bg-[#d4a017] text-white px-8 py-3 rounded-full font-bold cursor-pointer hover:-translate-y-1 transition-transform">Gold</div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-[#0c3c78] text-[#f5f8fc] text-center py-4">
+        <h2 class="text-xl font-bold">Wallet</h2>
+        <nav>
+            <ul class="list-none flex justify-center gap-5 my-2">
+                <li><a href="#" class="text-white no-underline hover:text-[#3b6fd8] transition-colors">Home</a></li>
+                <li><a href="#" class="text-white no-underline hover:text-[#3b6fd8] transition-colors">Features</a></li>
+                <li><a href="#" class="text-white no-underline hover:text-[#3b6fd8] transition-colors">Pricing</a></li>
+            </ul>
+        </nav>
+        <div class="flex justify-center gap-5 my-2">
+            <a href="#" class="text-[#f5f8fc] no-underline border border-[#f5f8fc] rounded-full w-12 h-12 flex justify-center items-center bg-[#3b6fd8] hover:bg-[#f5f8fc] hover:text-[#3b6fd8] transition-all">FB</a>
+            <a href="#" class="text-[#f5f8fc] no-underline border border-[#f5f8fc] rounded-full w-12 h-12 flex justify-center items-center bg-[#3b6fd8] hover:bg-[#f5f8fc] hover:text-[#3b6fd8] transition-all">IG</a>
+            <a href="#" class="text-[#f5f8fc] no-underline border border-[#f5f8fc] rounded-full w-12 h-12 flex justify-center items-center bg-[#3b6fd8] hover:bg-[#f5f8fc] hover:text-[#3b6fd8] transition-all">YT</a>
+            <a href="#" class="text-[#f5f8fc] no-underline border border-[#f5f8fc] rounded-full w-12 h-12 flex justify-center items-center bg-[#3b6fd8] hover:bg-[#f5f8fc] hover:text-[#3b6fd8] transition-all">LI</a>
+        </div>
+        <p class="mt-6 text-xs">&copy; 2024 Project SAC. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
